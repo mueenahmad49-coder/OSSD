@@ -1,0 +1,6 @@
+bill = 1000
+tax = bill * 0.16          # 160
+total_tax = bill + tax  # 1160
+tip = total_tax * 0.10  # 116
+final_amount = total_tax + tip  # 1276.00
+print(f"Final bill = {final_amount}")
